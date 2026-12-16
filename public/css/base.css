@@ -277,22 +277,14 @@ button, input, select, textarea {
 .btn-success {
   background: var(--cm-mint);
   border-color: var(--cm-mint);
-  color: #FFFFFF;
+  color: var(--cm-success-ink);
   box-shadow: 0 1px 2px rgba(5, 150, 105, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
 }
 @media (hover: hover) and (pointer: fine) {
   .btn-success:hover:not(:disabled) {
     background: color-mix(in srgb, var(--cm-mint) 88%, #000000);
     border-color: color-mix(in srgb, var(--cm-mint) 88%, #000000);
-    color: #FFFFFF;
-  }
-}
-:root[data-theme="dark"] .btn-success {
-  color: #052E16;
-}
-@media (hover: hover) and (pointer: fine) {
-  :root[data-theme="dark"] .btn-success:hover:not(:disabled) {
-    color: #052E16;
+    color: var(--cm-success-ink);
   }
 }
 
@@ -320,7 +312,7 @@ button, input, select, textarea {
   background: none;
   border: none;
   padding: 2px 6px;
-  color: var(--cm-accent);
+  color: var(--color-primary-text);
   font-weight: 600;
   cursor: pointer;
   border-radius: var(--cm-radius-sm);
@@ -434,7 +426,7 @@ button, input, select, textarea {
 
 .badge-pending {
   background: var(--cm-accent-soft);
-  color: var(--cm-accent);
+  color: var(--color-primary-text);
   border-color: color-mix(in srgb, var(--cm-accent) 24%, transparent);
 }
 .badge-changes {
@@ -475,7 +467,7 @@ button, input, select, textarea {
 }
 .ink-stamp.pending {
   border-color: var(--cm-accent);
-  color: var(--cm-accent);
+  color: var(--color-primary-text);
   background: var(--cm-accent-soft);
 }
 .ink-stamp.danger {
@@ -563,7 +555,7 @@ button, input, select, textarea {
   border: none;
   border-radius: 7px;
   background: transparent;
-  color: var(--cm-accent);
+  color: var(--color-primary-text);
   font-size: var(--cm-text-xs);
   font-weight: 600;
   cursor: pointer;
@@ -800,11 +792,11 @@ button, input, select, textarea {
 .pin-marker.studio::before { border-color: #2563eb; }
 
 .pin-marker.resolved {
-  background: #059669;
+  background: #047857;
   color: #ffffff;
   opacity: 0.78;
 }
-.pin-marker.resolved::before { border-color: #059669; }
+.pin-marker.resolved::before { border-color: #047857; }
 .pin-marker.resolved:hover,
 .pin-marker.resolved.highlighted { opacity: 1; }
 
@@ -925,12 +917,12 @@ button, input, select, textarea {
 .pin-toggle-btn.active {
   background: var(--cm-accent);
   border-color: var(--cm-accent);
-  color: #FFFFFF;
+  color: var(--cm-accent-ink);
 }
 
 .canvas-hint {
   font-size: var(--cm-text-xs);
-  color: var(--cm-accent);
+  color: var(--color-primary-text);
   background: var(--cm-accent-soft);
   border: 1px solid color-mix(in srgb, var(--cm-accent) 22%, transparent);
   padding: 8px 12px;
@@ -1036,9 +1028,9 @@ button, input, select, textarea {
 .step-node.done .step-node-dot {
   background: var(--cm-mint);
   border-color: var(--cm-mint);
-  color: #071b12;
+  color: var(--cm-success-ink);
 }
-.step-node.current, .step-node.active { color: var(--cm-accent); }
+.step-node.current, .step-node.active { color: var(--color-primary-text); }
 .step-node.current .step-node-dot,
 .step-node.active .step-node-dot {
   background: var(--cm-accent);
@@ -1046,7 +1038,7 @@ button, input, select, textarea {
   color: var(--cm-on-accent);
   box-shadow: 0 0 0 3px var(--cm-accent-soft);
 }
-.step-node.warn { color: var(--cm-warn); }
+.step-node.warn { color: var(--color-warning-text); }
 .step-node.warn .step-node-dot {
   background: var(--cm-warn);
   border-color: var(--cm-warn);
@@ -1152,7 +1144,7 @@ button, input, select, textarea {
   place-items: center;
 }
 .ann-pin-num.studio { background: #2563eb; }
-.ann-pin-num.resolved { background: #059669; }
+.ann-pin-num.resolved { background: #047857; }
 
 .ann-replies {
   margin-top: 8px;
@@ -1513,11 +1505,16 @@ button, input, select, textarea {
     --cm-ink: #0f172a !important;
     --cm-ink-2: #334155 !important;
     --cm-accent: #0F62FE !important;
-    --cm-mint: #059669 !important;
+    --cm-accent-soft: rgba(15, 98, 254, 0.08) !important;
+    --cm-accent-ink: #FFFFFF !important;
+    --cm-mint: #047857 !important;
+    --cm-success-ink: #FFFFFF !important;
     --cm-warn: #D97706 !important;
-    --cm-danger: #DC2626 !important;
+    --cm-danger: #B91C1C !important;
     --cm-line: #cbd5e1 !important;
     --cm-line-2: #94a3b8 !important;
+    --color-primary-text: #0043CE !important;
+    --color-warning-text: #92400E !important;
     --ux-page: #ffffff !important;
     --ux-surface: #ffffff !important;
     --ux-surface-2: #f8fafc !important;

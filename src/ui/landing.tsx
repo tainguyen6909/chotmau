@@ -321,7 +321,7 @@ export function Workflow() {
           <path className="flow-draw-line" pathLength="1" d="M236 56 H350" stroke="#0F62FE" strokeWidth="2.5" strokeLinecap="round"/>
           <path className="flow-signal" d="M236 56 H350" stroke="#60A5FA" strokeWidth="2" strokeLinecap="round"/>
           <path d="M570 56 H684" stroke="#cbd5e1" strokeWidth="2"/>
-          <path className="flow-draw-line" pathLength="1" d="M570 56 H684" stroke="#059669" strokeWidth="2.5" strokeLinecap="round"/>
+          <path className="flow-draw-line" pathLength="1" d="M570 56 H684" stroke="#047857" strokeWidth="2.5" strokeLinecap="round"/>
           <path className="flow-signal" d="M570 56 H684" stroke="#34D399" strokeWidth="2" strokeLinecap="round"/>
           <g className="workflow-node" data-step-index="0">
             <rect x="16" y="20" width="220" height="72" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
@@ -335,7 +335,7 @@ export function Workflow() {
           </g>
           <g className="workflow-node" data-step-index="2">
             <rect x="684" y="20" width="220" height="72" rx="10" fill="#ecfdf5" stroke="#6ee7b7"/>
-            <text x="794" y="50" textAnchor="middle" fill="#059669" fontSize="14" fontWeight="700" fontFamily="sans-serif">3. Ký chốt &amp; VietQR</text>
+            <text x="794" y="50" textAnchor="middle" fill="#047857" fontSize="14" fontWeight="700" fontFamily="sans-serif">3. Ký chốt &amp; VietQR</text>
             <text x="794" y="72" textAnchor="middle" fill="#047857" fontSize="12" fontFamily="sans-serif">In A4 &amp; nhận cọc ngay</text>
           </g>
         </svg>

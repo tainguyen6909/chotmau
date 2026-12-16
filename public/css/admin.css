@@ -288,7 +288,7 @@ body.adm-body {
 }
 
 .adm-mob-btn.active {
-  color: var(--cm-accent);
+  color: var(--color-primary-text);
   background: var(--cm-accent-soft);
   font-weight: 700;
 }
@@ -384,7 +384,7 @@ body.adm-body {
   }
   .adm-nav-btn.active {
     background: var(--cm-accent-soft);
-    color: var(--cm-accent);
+    color: var(--color-primary-text);
     border-color: var(--color-primary-border);
     font-weight: 700;
   }

@@ -16,7 +16,7 @@
 
   --cm-ink: #09090B;
   --cm-ink-2: #52525B;
-  --cm-ink-3: #71717A;
+  --cm-ink-3: #63636B;
 
   --cm-line: rgba(9, 9, 11, 0.08);
   --cm-line-2: rgba(9, 9, 11, 0.16);
@@ -27,9 +27,10 @@
   --cm-accent-soft: rgba(15, 98, 254, 0.08);
   --cm-accent-ink: #FFFFFF;
 
-  --cm-mint: #059669;
+  --cm-mint: #047857;
+  --cm-success-ink: #FFFFFF;
   --cm-warn: #D97706;
-  --cm-danger: #DC2626;
+  --cm-danger: #B91C1C;
 
   /* CMYK Prepress Primitives */
   --cm-cyan: #06B6D4;
@@ -73,7 +74,7 @@
 
   /* Motion */
   --cm-ease: cubic-bezier(0.16, 1, 0.3, 1);
-  --cm-spring: cubic-bezier(0.34, 1.45, 0.64, 1);
+  --cm-spring: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* --- Lucian UX/UI Tokens (--ux-*) --- */
   --ux-page: var(--cm-bg);
@@ -123,19 +124,20 @@
   --color-border-ink: var(--cm-ink);
 
   --color-primary: var(--cm-accent);
+  --color-primary-text: #0043CE;
   --color-primary-hover: var(--cm-accent-hover);
   --color-primary-soft: var(--cm-accent-soft);
   --color-primary-border: color-mix(in srgb, var(--cm-accent) 26%, transparent);
 
   --color-accent: var(--cm-danger);
-  --color-accent-hover: #B91C1C;
+  --color-accent-hover: #991B1B;
 
   --color-success: var(--cm-mint);
   --color-success-soft: color-mix(in srgb, var(--cm-mint) 11%, var(--cm-surface));
   --color-success-border: color-mix(in srgb, var(--cm-mint) 28%, transparent);
 
   --color-warning: var(--cm-warn);
-  --color-warning-text: #B45309;
+  --color-warning-text: #92400E;
   --color-warning-soft: color-mix(in srgb, var(--cm-warn) 11%, var(--cm-surface));
   --color-warning-border: color-mix(in srgb, var(--cm-warn) 28%, transparent);
 
@@ -200,15 +202,16 @@
     --cm-stage-bg: #05070B;
     --cm-ink: #FAFAFA;
     --cm-ink-2: #A1A1AA;
-    --cm-ink-3: #71717A;
+    --cm-ink-3: #94949E;
     --cm-line: rgba(255, 255, 255, 0.09);
     --cm-line-2: rgba(255, 255, 255, 0.18);
     --cm-accent: #3B82F6;
     --cm-on-accent: #081526;
     --cm-accent-hover: #60A5FA;
     --cm-accent-soft: rgba(59, 130, 246, 0.15);
-    --cm-accent-ink: #FFFFFF;
+    --cm-accent-ink: #081526;
     --cm-mint: #34D399;
+    --cm-success-ink: #052E16;
     --cm-warn: #FBBF24;
     --cm-danger: #F87171;
     --cm-shadow-xs: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -218,6 +221,7 @@
     --ux-glass-line: rgba(255, 255, 255, 0.14);
     --ux-shadow: rgba(0, 0, 0, 0.45);
     --ux-shadow-strong: rgba(0, 0, 0, 0.72);
+    --color-primary-text: #60A5FA;
     --color-warning-text: #FBBF24;
     --color-accent: #EF4444;
     --color-accent-hover: #DC2626;
@@ -233,15 +237,16 @@
   --cm-stage-bg: #05070B;
   --cm-ink: #FAFAFA;
   --cm-ink-2: #A1A1AA;
-  --cm-ink-3: #71717A;
+  --cm-ink-3: #94949E;
   --cm-line: rgba(255, 255, 255, 0.09);
   --cm-line-2: rgba(255, 255, 255, 0.18);
   --cm-accent: #3B82F6;
   --cm-on-accent: #081526;
   --cm-accent-hover: #60A5FA;
   --cm-accent-soft: rgba(59, 130, 246, 0.15);
-  --cm-accent-ink: #FFFFFF;
+  --cm-accent-ink: #081526;
   --cm-mint: #34D399;
+  --cm-success-ink: #052E16;
   --cm-warn: #FBBF24;
   --cm-danger: #F87171;
   --cm-shadow-xs: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.4);
@@ -251,6 +256,7 @@
   --ux-glass-line: rgba(255, 255, 255, 0.14);
   --ux-shadow: rgba(0, 0, 0, 0.45);
   --ux-shadow-strong: rgba(0, 0, 0, 0.72);
+  --color-primary-text: #60A5FA;
   --color-warning-text: #FBBF24;
   --color-accent: #EF4444;
   --color-accent-hover: #DC2626;

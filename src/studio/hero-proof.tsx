@@ -104,11 +104,7 @@ export function HeroProof() {
                   <span className="crop-mark crop-tr" aria-hidden="true"></span>
                   <span className="crop-mark crop-bl" aria-hidden="true"></span>
                   <span className="crop-mark crop-br" aria-hidden="true"></span>
-                  <div className="watermark-overlay" id="hero-wm-overlay" style={{ display: watermark ? "grid" : "none" }} aria-hidden="true">
-                    <span>MẪU DUYỆT</span><span>MẪU DUYỆT</span><span>MẪU DUYỆT</span>
-                    <span>MẪU DUYỆT</span><span>MẪU DUYỆT</span><span>MẪU DUYỆT</span>
-                    <span>MẪU DUYỆT</span><span>MẪU DUYỆT</span><span>MẪU DUYỆT</span>
-                  </div>
+                  <div className="watermark-overlay hero-wm-pattern" id="hero-wm-overlay" style={{ display: watermark ? "block" : "none" }} aria-hidden="true" />
                   <img className="hero-sign-face" id="hero-sign-face" src="/artwork/moc-mien-v2.svg" width="1500" height="600" fetchPriority="high" alt="Bảng hiệu Tiệm hoa Mộc Miên nền kem, chữ xanh lá và hoa mộc miên đỏ" draggable="false" />
                   <button type="button" className={`pin-marker draft${highlight === 1 ? " highlighted" : ""}`} onClick={e => select(e,1)} data-hero-pin="1" style={{ "--pin-x": "84%", "--pin-y": "28%" } as React.CSSProperties} aria-label="Xem ghim #1">1</button>
                   <button type="button" className={`pin-marker studio${highlight === 2 ? " highlighted" : ""}`} onClick={e => select(e,2)} data-hero-pin="2" style={{ "--pin-x": "18%", "--pin-y": "74%" } as React.CSSProperties} aria-label="Xem ghim #2">2</button>

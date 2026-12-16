@@ -3,10 +3,7 @@
   --motion-feedback: 160ms;
   --motion-settle: 320ms;
   --motion-out: cubic-bezier(.2,.8,.25,1);
-  --motion-spring: cubic-bezier(.25,1.28,.45,1);
-}
-@supports (animation-timing-function: linear(0, 1)) {
-  :root { --motion-spring: linear(0,.095 5%,.295 10%,.516 15%,.711 20%,.861 25%,.963 30%,1.023 35%,1.05 40%,1.054 45%,1.046 50%,1.022 60%,1.004 70%,.998 80%,1); }
+  --motion-spring: cubic-bezier(0.22, 1, 0.36, 1);
 }
 .motion-list-shell { position: relative; }
 .motion-list-exits { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
